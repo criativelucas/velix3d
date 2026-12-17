@@ -1,0 +1,555 @@
+{
+  "categorias": [
+    {
+      "id": "natal",
+      "nome": "Natal",
+      "cor": "#c8202c",
+      "capa": "/img/produtos/renas-decorativas-com-bandeja-1.webp",
+      "ordem": 0
+    },
+    {
+      "id": "religiosos",
+      "nome": "Religiosos",
+      "cor": "#2f4f93",
+      "capa": "/img/produtos/sao-jose-2.webp",
+      "ordem": 1
+    },
+    {
+      "id": "monitor",
+      "nome": "Amigos de monitor",
+      "cor": "#1f9461",
+      "capa": "/img/produtos/bom-pastor-1.webp",
+      "ordem": 2
+    },
+    {
+      "id": "chaveiros",
+      "nome": "Chaveiros",
+      "cor": "#e2357a",
+      "capa": "/img/produtos/chaveiro-com-nome-1.webp",
+      "ordem": 3
+    },
+    {
+      "id": "casa",
+      "nome": "Casa e escritório",
+      "cor": "#a8774a",
+      "capa": "/img/produtos/kit-ore-e-confie-1.webp",
+      "ordem": 4
+    },
+    {
+      "id": "personalizados",
+      "nome": "Personalizados",
+      "cor": "#7048e8",
+      "capa": "/img/produtos/letra-grande-dados-de-nascimento-2.webp",
+      "ordem": 5
+    }
+  ],
+  "produtos": [
+    {
+      "slug": "renas-decorativas-com-bandeja",
+      "nome": "Renas decorativas com bandeja",
+      "preco": null,
+      "categorias": [
+        "natal",
+        "casa"
+      ],
+      "descricao": "Trio de renas caneladas em vermelho, verde e marrom sobre bandeja. O efeito canelado reflete a luz e deixa a mesa da ceia com cara de revista.",
+      "novidade": true,
+      "fotos": [
+        "/img/produtos/renas-decorativas-com-bandeja-1.webp",
+        "/img/produtos/renas-decorativas-com-bandeja-2.webp",
+        "/img/produtos/renas-decorativas-com-bandeja-3.webp"
+      ],
+      "personalizacao": null,
+      "ordem": 0
+    },
+    {
+      "slug": "luminaria-globo-de-natal",
+      "nome": "Luminária globo de Natal",
+      "preco": null,
+      "categorias": [
+        "natal"
+      ],
+      "descricao": "Globo iluminado com cena de Natal e ursinho polar de gorro sobre bandeja. Aceso à noite, cria um clima aconchegante em qualquer cantinho.",
+      "novidade": true,
+      "fotos": [
+        "/img/produtos/luminaria-globo-de-natal-1.webp",
+        "/img/produtos/luminaria-globo-de-natal-2.webp"
+      ],
+      "personalizacao": null,
+      "ordem": 1
+    },
+    {
+      "slug": "chaveiro-com-nome",
+      "nome": "Chaveiro com nome",
+      "preco": null,
+      "categorias": [
+        "chaveiros",
+        "personalizados"
+      ],
+      "descricao": "O nome que você quiser em letras firmes e cores vivas, com argola resistente. Lembrancinha que todo mundo usa de verdade, por unidade ou em kit.",
+      "personalizacao": {
+        "dica": "Um nome por linha",
+        "max": 400,
+        "multilinha": true
+      },
+      "novidade": true,
+      "fotos": [
+        "/img/produtos/chaveiro-com-nome-1.webp",
+        "/img/produtos/chaveiro-com-nome-2.webp",
+        "/img/produtos/chaveiro-com-nome-3.webp"
+      ],
+      "ordem": 2
+    },
+    {
+      "slug": "enfeite-de-natal-personalizado",
+      "nome": "Enfeite de Natal personalizado",
+      "preco": 7,
+      "categorias": [
+        "natal",
+        "personalizados"
+      ],
+      "descricao": "Enfeite redondo vazado com flocos de neve e o nome de cada pessoa da família. Detalhe delicado que deixa a árvore única, ano após ano.",
+      "personalizacao": {
+        "dica": "Nome que vai no enfeite",
+        "max": 14
+      },
+      "novidade": true,
+      "fotos": [
+        "/img/produtos/enfeite-de-natal-personalizado-1.webp",
+        "/img/produtos/enfeite-de-natal-personalizado-2.webp",
+        "/img/produtos/enfeite-de-natal-personalizado-3.webp"
+      ],
+      "ordem": 3
+    },
+    {
+      "slug": "sagrada-familia",
+      "nome": "Sagrada Família",
+      "preco": 30,
+      "categorias": [
+        "natal",
+        "religiosos"
+      ],
+      "descricao": "Maria, José e o Menino Jesus em traços suaves e acabamento delicado. Uma peça cheia de significado, para o presépio ou para o ano todo.",
+      "novidade": true,
+      "fotos": [
+        "/img/produtos/sagrada-familia-1.webp",
+        "/img/produtos/sagrada-familia-2.webp"
+      ],
+      "personalizacao": null,
+      "ordem": 4
+    },
+    {
+      "slug": "arvore-de-natal",
+      "nome": "Árvore de Natal",
+      "preco": 30,
+      "categorias": [
+        "natal"
+      ],
+      "descricao": "Árvore de Natal em camadas, com estrela vermelha no topo. Compacta e charmosa para mesas, prateleiras e o cantinho do presépio.",
+      "fotos": [
+        "/img/produtos/arvore-de-natal-1.webp"
+      ],
+      "novidade": false,
+      "personalizacao": null,
+      "ordem": 5
+    },
+    {
+      "slug": "bolas-colmeia-e-sinos",
+      "nome": "Bolas colmeia e sinos",
+      "preco": null,
+      "categorias": [
+        "natal"
+      ],
+      "descricao": "Bolas no estilo colmeia e sinos vazados que brincam com a luz da árvore. Decoração diferente de tudo que se vê em loja.",
+      "novidade": true,
+      "fotos": [
+        "/img/produtos/bolas-colmeia-e-sinos-1.webp",
+        "/img/produtos/bolas-colmeia-e-sinos-2.webp",
+        "/img/produtos/bolas-colmeia-e-sinos-3.webp"
+      ],
+      "personalizacao": null,
+      "ordem": 6
+    },
+    {
+      "slug": "presepio-decorativo-natalino",
+      "nome": "Presépio decorativo natalino",
+      "preco": 45,
+      "categorias": [
+        "natal",
+        "religiosos"
+      ],
+      "descricao": "Presépio completo para montar o cantinho do Natal na estante ou na mesa da ceia, com detalhes bem definidos em cada figura.",
+      "fotos": [
+        "/img/produtos/presepio-decorativo-natalino-1.webp",
+        "/img/produtos/presepio-decorativo-natalino-2.webp"
+      ],
+      "novidade": false,
+      "personalizacao": null,
+      "ordem": 7
+    },
+    {
+      "slug": "estrela-de-natal",
+      "nome": "Estrela de Natal",
+      "preco": 35,
+      "categorias": [
+        "natal"
+      ],
+      "descricao": "Estrela decorativa com acabamento caprichado, para o topo da árvore, a porta ou a estante.",
+      "fotos": [
+        "/img/produtos/estrela-de-natal-1.webp"
+      ],
+      "novidade": false,
+      "personalizacao": null,
+      "ordem": 8
+    },
+    {
+      "slug": "mini-grinch-papai-noel-monitor",
+      "nome": "Mini Grinch Papai Noel no monitor",
+      "preco": 30,
+      "categorias": [
+        "natal",
+        "monitor"
+      ],
+      "descricao": "Sentado na borda do monitor, deixa a mesa de trabalho no clima de Natal e arranca sorrisos de quem passa.",
+      "fotos": [
+        "/img/produtos/mini-grinch-papai-noel-monitor-1.webp"
+      ],
+      "novidade": false,
+      "personalizacao": null,
+      "ordem": 9
+    },
+    {
+      "slug": "papai-noel-mini-monitor",
+      "nome": "Papai Noel mini para monitor",
+      "preco": 20,
+      "categorias": [
+        "natal",
+        "monitor"
+      ],
+      "descricao": "Papai Noel pequenino que se apoia no monitor ou na prateleira. Lembrancinha perfeita para amigo secreto.",
+      "fotos": [
+        "/img/produtos/papai-noel-mini-monitor-1.webp"
+      ],
+      "novidade": false,
+      "personalizacao": null,
+      "ordem": 10
+    },
+    {
+      "slug": "kit-ore-e-confie",
+      "nome": "Kit Ore e confie",
+      "preco": null,
+      "categorias": [
+        "religiosos",
+        "casa"
+      ],
+      "descricao": "Letreiro “Ore e confie” com miniatura de Jesus sobre bandeja. Uma mensagem de fé bonita de ver todos os dias.",
+      "novidade": true,
+      "fotos": [
+        "/img/produtos/kit-ore-e-confie-1.webp"
+      ],
+      "personalizacao": null,
+      "ordem": 11
+    },
+    {
+      "slug": "mini-jesus",
+      "nome": "Mini Jesus",
+      "preco": 20,
+      "categorias": [
+        "religiosos",
+        "monitor"
+      ],
+      "descricao": "Miniatura de Jesus com traços delicados, para acompanhar você no monitor ou na prateleira.",
+      "fotos": [
+        "/img/produtos/mini-jesus-1.webp"
+      ],
+      "novidade": false,
+      "personalizacao": null,
+      "ordem": 12
+    },
+    {
+      "slug": "bom-pastor",
+      "nome": "Bom Pastor",
+      "preco": 30,
+      "categorias": [
+        "religiosos",
+        "monitor"
+      ],
+      "descricao": "Jesus Bom Pastor em miniatura, feito para se apoiar na borda do monitor e lembrar que você não está sozinho.",
+      "fotos": [
+        "/img/produtos/bom-pastor-1.webp"
+      ],
+      "novidade": false,
+      "personalizacao": null,
+      "ordem": 13
+    },
+    {
+      "slug": "sagrado-coracao",
+      "nome": "Sagrado Coração",
+      "preco": 30,
+      "categorias": [
+        "religiosos",
+        "monitor"
+      ],
+      "descricao": "Sagrado Coração de Jesus em miniatura, companhia cheia de fé para a mesa de trabalho.",
+      "fotos": [
+        "/img/produtos/sagrado-coracao-1.webp"
+      ],
+      "novidade": false,
+      "personalizacao": null,
+      "ordem": 14
+    },
+    {
+      "slug": "em-oracao",
+      "nome": "Em oração",
+      "preco": 30,
+      "categorias": [
+        "religiosos",
+        "monitor"
+      ],
+      "descricao": "Miniatura em posição de oração que se apoia no monitor. Um convite para pausar e agradecer.",
+      "fotos": [
+        "/img/produtos/em-oracao-1.webp"
+      ],
+      "novidade": false,
+      "personalizacao": null,
+      "ordem": 15
+    },
+    {
+      "slug": "coracao-de-mao",
+      "nome": "Coração de mão",
+      "preco": 30,
+      "categorias": [
+        "religiosos",
+        "monitor"
+      ],
+      "descricao": "Miniatura fazendo coração com as mãos: carinho em forma de peça para alegrar o monitor.",
+      "fotos": [
+        "/img/produtos/coracao-de-mao-1.webp"
+      ],
+      "novidade": false,
+      "personalizacao": null,
+      "ordem": 16
+    },
+    {
+      "slug": "mini-nossa-senhora",
+      "nome": "Mini Nossa Senhora",
+      "preco": 20,
+      "categorias": [
+        "religiosos",
+        "monitor"
+      ],
+      "descricao": "Nossa Senhora em miniatura, sentadinha no monitor ou na prateleira, com acabamento delicado.",
+      "fotos": [
+        "/img/produtos/mini-nossa-senhora-1.webp"
+      ],
+      "novidade": false,
+      "personalizacao": null,
+      "ordem": 17
+    },
+    {
+      "slug": "sagrada-familia-mini",
+      "nome": "Sagrada Família mini",
+      "preco": 50,
+      "categorias": [
+        "religiosos",
+        "natal"
+      ],
+      "descricao": "Sagrada Família em tamanho mini, ideal para lembrancinhas de batizado, primeira comunhão e Natal.",
+      "fotos": [
+        "/img/produtos/sagrada-familia-mini-1.webp"
+      ],
+      "novidade": false,
+      "personalizacao": null,
+      "ordem": 18
+    },
+    {
+      "slug": "sao-jose",
+      "nome": "São José",
+      "preco": 20,
+      "categorias": [
+        "religiosos"
+      ],
+      "descricao": "São José em miniatura com traços delicados, entregue com o cartão “Feito com amor para abençoar”.",
+      "fotos": [
+        "/img/produtos/sao-jose-1.webp",
+        "/img/produtos/sao-jose-2.webp"
+      ],
+      "novidade": false,
+      "personalizacao": null,
+      "ordem": 19
+    },
+    {
+      "slug": "nossa-senhora-de-fatima",
+      "nome": "Nossa Senhora de Fátima",
+      "preco": 20,
+      "categorias": [
+        "religiosos"
+      ],
+      "descricao": "Nossa Senhora de Fátima em miniatura, com detalhes bem definidos e acabamento cuidadoso.",
+      "fotos": [
+        "/img/produtos/nossa-senhora-de-fatima-1.webp"
+      ],
+      "novidade": false,
+      "personalizacao": null,
+      "ordem": 20
+    },
+    {
+      "slug": "nossa-senhora-das-gracas",
+      "nome": "Nossa Senhora das Graças",
+      "preco": 20,
+      "categorias": [
+        "religiosos"
+      ],
+      "descricao": "Nossa Senhora das Graças em miniatura, com detalhes bem definidos e acabamento cuidadoso.",
+      "fotos": [
+        "/img/produtos/nossa-senhora-das-gracas-1.webp"
+      ],
+      "novidade": false,
+      "personalizacao": null,
+      "ordem": 21
+    },
+    {
+      "slug": "santo-antonio",
+      "nome": "Santo Antônio",
+      "preco": 20,
+      "categorias": [
+        "religiosos"
+      ],
+      "descricao": "Santo Antônio em miniatura, presente cheio de carinho e devoção.",
+      "fotos": [
+        "/img/produtos/santo-antonio-1.webp"
+      ],
+      "novidade": false,
+      "personalizacao": null,
+      "ordem": 22
+    },
+    {
+      "slug": "letra-grande-dados-de-nascimento",
+      "nome": "Letra grande com dados de nascimento",
+      "preco": 70,
+      "categorias": [
+        "casa",
+        "personalizados"
+      ],
+      "descricao": "Letra inicial grande com nome, data, hora, peso e altura do nascimento. A lembrança mais fofa para o quarto do bebê.",
+      "personalizacao": {
+        "dica": "Nome, data, hora, peso e altura",
+        "max": 160,
+        "multilinha": true
+      },
+      "fotos": [
+        "/img/produtos/letra-grande-dados-de-nascimento-1.webp",
+        "/img/produtos/letra-grande-dados-de-nascimento-2.webp"
+      ],
+      "novidade": false,
+      "ordem": 23
+    },
+    {
+      "slug": "placas-profissoes",
+      "nome": "Placa de profissão",
+      "preco": 80,
+      "categorias": [
+        "casa",
+        "personalizados"
+      ],
+      "descricao": "Placa de mesa com nome e símbolo da profissão, em cores firmes e letras bem definidas. Presente certeiro para formatura, consultório ou escritório.",
+      "personalizacao": {
+        "dica": "Nome e profissão",
+        "max": 60
+      },
+      "fotos": [
+        "/img/produtos/placas-profissoes-1.webp"
+      ],
+      "novidade": false,
+      "ordem": 24
+    },
+    {
+      "slug": "porta-retrato-suspenso",
+      "nome": "Porta-retrato suspenso",
+      "preco": 40,
+      "categorias": [
+        "casa"
+      ],
+      "descricao": "Porta-retrato com a foto suspensa, leve e moderno, para destacar uma lembrança especial na mesa ou na estante.",
+      "fotos": [
+        "/img/produtos/porta-retrato-suspenso-1.webp"
+      ],
+      "novidade": false,
+      "personalizacao": null,
+      "ordem": 25
+    },
+    {
+      "slug": "porta-canetas",
+      "nome": "Porta-canetas",
+      "preco": 40,
+      "categorias": [
+        "casa"
+      ],
+      "descricao": "Porta-canetas resistente e bonito para organizar a mesa de casa ou do escritório.",
+      "fotos": [
+        "/img/produtos/porta-canetas-1.webp"
+      ],
+      "novidade": false,
+      "personalizacao": null,
+      "ordem": 26
+    },
+    {
+      "slug": "bandeja",
+      "nome": "Bandeja canelada",
+      "preco": 20,
+      "categorias": [
+        "casa"
+      ],
+      "descricao": "Bandeja canelada para organizar chaves e bijuterias ou servir de base para as suas peças decorativas.",
+      "fotos": [
+        "/img/produtos/bandeja-1.webp"
+      ],
+      "novidade": false,
+      "personalizacao": null,
+      "ordem": 27
+    },
+    {
+      "slug": "mascote-do-flamengo",
+      "nome": "Mascote rubro-negro",
+      "preco": 150,
+      "categorias": [
+        "personalizados"
+      ],
+      "descricao": "Mascote com a camisa 10 em pose de força, impresso em várias cores e cheio de detalhes. Para o torcedor que merece um presente à altura.",
+      "fotos": [
+        "/img/produtos/mascote-do-flamengo-1.webp"
+      ],
+      "novidade": false,
+      "personalizacao": null,
+      "ordem": 28
+    },
+    {
+      "slug": "impressao-3d-sob-medida",
+      "nome": "Impressão 3D sob medida",
+      "preco": null,
+      "categorias": [
+        "personalizados"
+      ],
+      "descricao": "Bonecos personalizados, personagens, placas e peças únicas criadas do zero. Conte sua ideia e receba o orçamento com prévia.",
+      "fotos": [
+        "/img/produtos/impressao-3d-sob-medida-1.webp"
+      ],
+      "novidade": false,
+      "personalizacao": null,
+      "ordem": 29
+    }
+  ],
+  "config": {
+    "whatsapp": "5592984188146",
+    "instagram": "https://www.instagram.com/velix3d_/",
+    "freteGratisAcima": null,
+    "retirada": "Manaus, AM",
+    "avisos": [
+      "Acabamento caprichado em cada peça",
+      "Personalize com nome e cores",
+      "Pronto para presentear",
+      "Envio para todo o Brasil",
+      "Brindes para empresas e eventos"
+    ]
+  }
+}
