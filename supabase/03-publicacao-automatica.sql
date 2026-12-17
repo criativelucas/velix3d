@@ -40,7 +40,7 @@ begin
     where id = 1 and pendente and deploy_hook is not null
     returning deploy_hook into hook;
   if hook is not null then
-    perform net.http_post(url := hook);
+    perform net.http_post(url := hook, timeout_milliseconds := 15000); -- a Vercel pode levar alguns segundos para responder
   end if;
 end $$;
 revoke execute on function public.publicar_se_pendente() from public, anon, authenticated;
