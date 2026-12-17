@@ -2,6 +2,18 @@ import Image from "next/image";
 import { CONFIG, waLink } from "@/data/config";
 import { CATEGORIAS } from "@/data/catalogo";
 import { IconeWhats } from "./Pedido";
+import Redes, { REDES_LISTA } from "./Redes";
+
+// "5592984188146" -> "(92) 98418-8146"
+const telefone = (n: string) => {
+  const m = n.match(/^55(\d{2})(\d{4,5})(\d{4})$/);
+  return m ? `(${m[1]}) ${m[2]}-${m[3]}` : "";
+};
+// "https://www.tiktok.com/@velixtresd.impres" -> "@velixtresd.impres"
+const perfil = (url: string) => {
+  const p = url.replace(/\/+$/, "").split("/").pop() ?? "";
+  return p.startsWith("@") ? p : `@${p}`;
+};
 
 export default function Rodape() {
   return (
@@ -12,7 +24,8 @@ export default function Rodape() {
             <Image src="/logo-velix.jpg" alt="" width={48} height={48} className="rounded-full" />
             <span className="font-display text-xl font-semibold text-white">Velix 3D</span>
           </div>
-          <p className="mt-4 max-w-xs leading-relaxed">Do conceito à criação. Presentes e peças personalizadas em impressão 3D, com acabamento caprichado e envio para todo o Brasil.</p>
+          <Redes className="-ml-2 mt-4 text-pla/80" item="rounded-full p-2 hover:bg-white/10 hover:text-white" />
+          <p className="mt-3 max-w-xs leading-relaxed">Do conceito à criação. Presentes e peças personalizadas em impressão 3D, com acabamento caprichado e envio para todo o Brasil.</p>
         </div>
         <nav aria-label="Categorias no rodapé">
           <h2 className="font-display text-sm font-semibold text-white">Catálogo</h2>
@@ -36,14 +49,23 @@ export default function Rodape() {
           <ul className="mt-3 space-y-2 text-sm">
             <li>
               <a href={waLink("Olá, Velix 3D!")} target="_blank" rel="noreferrer" className="inline-flex items-center gap-1.5 hover:text-white">
-                <IconeWhats className="size-4" /> WhatsApp
+                <IconeWhats className="size-4" /> WhatsApp {telefone(CONFIG.whatsapp)}
               </a>
             </li>
-            <li>
-              <a href={CONFIG.instagram} target="_blank" rel="noreferrer" className="hover:text-white">
-                Instagram {CONFIG.instagramUser}
-              </a>
-            </li>
+            {REDES_LISTA.map((r) => (
+              <li key={r.nome}>
+                <a href={r.url} target="_blank" rel="noreferrer" className="hover:text-white">
+                  {r.nome} {perfil(r.url)}
+                </a>
+              </li>
+            ))}
+            {CONFIG.email && (
+              <li>
+                <a href={`mailto:${CONFIG.email}`} className="hover:text-white">
+                  {CONFIG.email}
+                </a>
+              </li>
+            )}
             <li>{CONFIG.cidade}, com envio para todo o Brasil</li>
           </ul>
         </div>

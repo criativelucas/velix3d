@@ -4,6 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { CONFIG } from "@/data/config";
 import { usePedido } from "./Pedido";
+import Redes from "./Redes";
 
 const MENU = [
   { label: "Natal", href: "/#natal" },
@@ -31,13 +32,8 @@ export default function Header() {
           ))}
         </nav>
         <div className="flex items-center gap-1.5">
-          <a href={CONFIG.instagram} target="_blank" rel="noreferrer" aria-label="Instagram da Velix 3D" className="rounded-full p-2 text-pla/75 hover:text-white">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" aria-hidden="true">
-              <rect x="3" y="3" width="18" height="18" rx="5" />
-              <circle cx="12" cy="12" r="4" />
-              <circle cx="17.5" cy="6.5" r="1" fill="currentColor" />
-            </svg>
-          </a>
+          {/* no celular só o Instagram cabe ao lado do botão do pedido */}
+          <Redes className="text-pla/75" item="rounded-full p-2 hover:text-white [&:not(:first-child)]:hidden sm:[&:not(:first-child)]:block" />
           <button onClick={abrir} className="flex items-center gap-2 rounded-full bg-laranja py-1.5 pl-3 pr-1.5 text-sm font-semibold text-navy">
             Meu pedido
             <span className="grid min-w-6 place-items-center rounded-full bg-navy px-1.5 text-xs leading-6 text-pla tabular-nums" aria-label={`${qtd} itens`}>

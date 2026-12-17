@@ -23,6 +23,9 @@ export type Produto = {
 export type ConfigLoja = {
   whatsapp: string;
   instagram: string;
+  tiktok: string;
+  facebook: string;
+  email: string;
   freteGratisAcima: number | null;
   retirada: string;
   avisos: string[];

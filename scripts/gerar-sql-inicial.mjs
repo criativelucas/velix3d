@@ -16,6 +16,6 @@ linhas.push(
   "",
 );
 const c = d.config;
-linhas.push(`update public.config set whatsapp = ${q(c.whatsapp)}, instagram = ${q(c.instagram)}, frete_gratis_acima = ${q(c.freteGratisAcima)}, retirada = ${q(c.retirada)}, avisos = ${arr(c.avisos)} where id = 1;`, "");
+linhas.push(`update public.config set whatsapp = ${q(c.whatsapp)}, instagram = ${q(c.instagram)}, tiktok = ${q(c.tiktok)}, facebook = ${q(c.facebook)}, email = ${q(c.email)}, frete_gratis_acima = ${q(c.freteGratisAcima)}, retirada = ${q(c.retirada)}, avisos = ${arr(c.avisos)} where id = 1;`, "");
 writeFileSync(new URL("../supabase/02-dados-iniciais.sql", import.meta.url), linhas.join("\n"));
 console.log("supabase/02-dados-iniciais.sql gerado");

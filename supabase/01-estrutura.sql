@@ -35,6 +35,10 @@ create table if not exists public.config (
   retirada text not null default 'Manaus, AM',
   avisos text[] not null default '{}'
 );
+alter table public.config
+  add column if not exists tiktok text not null default '',
+  add column if not exists facebook text not null default '',
+  add column if not exists email text not null default '';
 insert into public.config (id) values (1) on conflict (id) do nothing;
 
 -- Quem pode editar (e-mail da conta do dono)

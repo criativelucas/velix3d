@@ -5,6 +5,9 @@ export const CONFIG = {
   // WhatsApp vazio = o WhatsApp abre para a pessoa escolher o contato. Formato: 55 + DDD + número.
   whatsapp: CONFIG_LOJA.whatsapp.replace(/\D/g, ""),
   instagram: CONFIG_LOJA.instagram,
+  tiktok: CONFIG_LOJA.tiktok ?? "",
+  facebook: CONFIG_LOJA.facebook ?? "",
+  email: CONFIG_LOJA.email ?? "",
   instagramUser: "@velix3d_",
   cidade: "Manaus, AM",
   // endereço público do site (links de compartilhamento, Google). Trocar quando o domínio próprio estiver ativo.

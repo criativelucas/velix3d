@@ -124,7 +124,7 @@ export function Categorias({ avisar }: { avisar: Avisar }) {
   );
 }
 
-type Config = { whatsapp: string; instagram: string; frete: string; retirada: string; avisos: string };
+type Config = { whatsapp: string; instagram: string; tiktok: string; facebook: string; email: string; frete: string; retirada: string; avisos: string };
 
 // "(92) 99123-4567" -> "5592991234567"; vazio é permitido
 function whatsNormalizado(t: string) {
@@ -147,6 +147,9 @@ export function Configuracoes({ avisar }: { avisar: Avisar }) {
       setC({
         whatsapp: data.whatsapp,
         instagram: data.instagram,
+        tiktok: data.tiktok ?? "",
+        facebook: data.facebook ?? "",
+        email: data.email ?? "",
         frete: precoParaTexto(data.frete_gratis_acima === null ? null : Number(data.frete_gratis_acima)),
         retirada: data.retirada,
         avisos: (data.avisos as string[]).join("\n"),
@@ -170,6 +173,9 @@ export function Configuracoes({ avisar }: { avisar: Avisar }) {
     const frete = precoDeTexto(c.frete);
     if (Number.isNaN(frete)) e.frete = "Valor inválido. Exemplo: 299,00 (ou deixe vazio).";
     if (!/^https:\/\/(www\.)?instagram\.com\/.+/.test(c.instagram.trim())) e.instagram = "Use o link do perfil, ex.: https://www.instagram.com/velix3d_/";
+    if (c.tiktok.trim() && !/^https:\/\/(www\.)?tiktok\.com\/@.+/.test(c.tiktok.trim())) e.tiktok = "Use o link do perfil, ex.: https://www.tiktok.com/@velixtresd.impres (ou deixe vazio).";
+    if (c.facebook.trim() && !/^https:\/\/(www\.|m\.)?facebook\.com\/.+/.test(c.facebook.trim())) e.facebook = "Use o link da página, ex.: https://www.facebook.com/velixtresdimpressoes (ou deixe vazio).";
+    if (c.email.trim() && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(c.email.trim())) e.email = "E-mail inválido (ou deixe vazio).";
     setErros(e);
     if (Object.keys(e).length) return avisar("Confira os campos destacados.", true);
     setSalvando(true);
@@ -178,6 +184,9 @@ export function Configuracoes({ avisar }: { avisar: Avisar }) {
       .update({
         whatsapp: whats,
         instagram: c.instagram.trim(),
+        tiktok: c.tiktok.trim().split("?")[0],
+        facebook: c.facebook.trim().split("?")[0],
+        email: c.email.trim().toLowerCase(),
         frete_gratis_acima: frete,
         retirada: c.retirada.trim(),
         avisos: c.avisos
@@ -214,6 +223,21 @@ export function Configuracoes({ avisar }: { avisar: Avisar }) {
         Link do Instagram
         <input type="url" value={c.instagram} onChange={(e) => muda("instagram", e.target.value)} className={campo} />
         {msg("instagram")}
+      </label>
+      <label className={rotulo}>
+        Link do TikTok <span className="font-normal text-grafite/60">(opcional)</span>
+        <input type="url" value={c.tiktok} onChange={(e) => muda("tiktok", e.target.value)} className={campo} />
+        {msg("tiktok")}
+      </label>
+      <label className={rotulo}>
+        Link do Facebook <span className="font-normal text-grafite/60">(opcional)</span>
+        <input type="url" value={c.facebook} onChange={(e) => muda("facebook", e.target.value)} className={campo} />
+        {msg("facebook")}
+      </label>
+      <label className={rotulo}>
+        E-mail de contato <span className="font-normal text-grafite/60">(aparece no rodapé)</span>
+        <input type="email" value={c.email} onChange={(e) => muda("email", e.target.value)} className={campo} />
+        {msg("email")}
       </label>
       <label className={rotulo}>
         Frete grátis a partir de (R$)

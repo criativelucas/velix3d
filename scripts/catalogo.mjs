@@ -22,7 +22,7 @@ async function ler(tabela, query) {
 const [categorias, produtos, configs] = await Promise.all([
   ler("categorias", "select=id,nome,cor,capa,ordem&visivel=eq.true&order=ordem"),
   ler("produtos", "select=slug,nome,preco,categorias,fotos,descricao,personalizacao,novidade,ordem&visivel=eq.true&order=ordem"),
-  ler("config", "select=whatsapp,instagram,freteGratisAcima:frete_gratis_acima,retirada,avisos&id=eq.1"),
+  ler("config", "select=whatsapp,instagram,tiktok,facebook,email,freteGratisAcima:frete_gratis_acima,retirada,avisos&id=eq.1"),
 ]);
 if (!configs[0]) throw new Error("catálogo: tabela config vazia. Rode supabase/01-estrutura.sql.");
 
