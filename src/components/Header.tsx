@@ -49,12 +49,12 @@ export default function Header() {
           </a>
         ))}
       </nav>
-      <div className="overflow-hidden border-t border-white/10 bg-navy-2 py-1.5 text-xs font-medium text-pla/75" aria-hidden="true">
+      <div className="overflow-hidden bg-laranja py-2 text-[13px] font-bold text-navy" aria-hidden="true">
         <div className="marquee flex w-max gap-8 whitespace-nowrap">
           {[...CONFIG.avisos, ...CONFIG.avisos].map((a, i) => (
             <span key={i} className="flex items-center gap-8">
               {a}
-              <span className="size-1.5 rounded-full" style={{ background: ["#ff6b1a", "#2fa36b", "#e2357a", "#4c7ef3", "#f4c542"][i % 5] }} />
+              <span className="size-1.5 rounded-full bg-navy/70" />
             </span>
           ))}
         </div>
