@@ -10,7 +10,7 @@ export const metadata: Metadata = {
   metadataBase: new URL(CONFIG.site),
   title: { default: "Velix 3D | Impressão 3D personalizada em Manaus", template: "%s | Velix 3D" },
   description: "Presentes e peças personalizadas em impressão 3D, com acabamento caprichado: Natal, linha religiosa, chaveiros com nome e brindes. Envio para todo o Brasil.",
-  openGraph: { type: "website", locale: "pt_BR", siteName: "Velix 3D", images: ["/img/banners/natal.webp"] },
+  openGraph: { type: "website", locale: "pt_BR", siteName: "Velix 3D", images: ["/img/banners/chaveiros.webp"] },
   icons: { icon: "/logo-velix.jpg" },
 };
 

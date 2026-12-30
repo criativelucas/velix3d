@@ -63,19 +63,6 @@ export type Banner = {
 
 export const BANNERS: Banner[] = [
   {
-    id: "natal",
-    selo: "Coleção de Natal",
-    titulo: "Natal com detalhes que encantam",
-    texto: "Renas caneladas, presépios, árvores e enfeites com o nome da família. Peças que enfeitam a casa e viram tradição.",
-    img: "/img/banners/natal.webp",
-    alt: "Trio de renas caneladas vermelha, verde e marrom sobre bandeja",
-    pos: "center 38%",
-    cor: "#9e1b25",
-    cta: { label: "Ver coleção de Natal", href: "/#natal" },
-    whats: "Olá, Velix 3D! Quero encomendar peças de Natal.",
-    extras: ["Personalize com nomes", "Envio para todo o Brasil"],
-  },
-  {
     id: "chaveiros",
     selo: "Chaveiros personalizados",
     titulo: "Seu nome, sua cor, seu chaveiro",
