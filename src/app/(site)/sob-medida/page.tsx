@@ -13,7 +13,7 @@ const EXEMPLOS = [
   { img: "/img/produtos/chaveiro-com-nome-2.webp", t: "Chaveiros com nome em kit" },
   { img: "/img/banners/brindes.webp", t: "Troféus para evento" },
   { img: "/img/produtos/kit-ore-e-confie-1.webp", t: "Letreiro com miniatura" },
-  { img: "/img/produtos/luminaria-globo-de-natal-1.webp", t: "Luminária decorativa" },
+  { img: "/img/produtos/placas-profissoes-1.webp", t: "Placa de profissão" },
   { img: "/img/produtos/mascote-do-flamengo-1.webp", t: "Mascote em várias cores" },
 ];
 
@@ -72,7 +72,7 @@ export default function SobMedida() {
       <section id="brindes" className="mx-auto max-w-6xl scroll-mt-28 px-4 pb-20" aria-labelledby="tit-brindes">
         <div className="grid items-center gap-8 rounded-3xl bg-white p-6 md:grid-cols-2 md:p-10">
           <div className="relative aspect-[4/3] overflow-hidden rounded-2xl">
-            <Image src="/img/produtos/enfeite-de-natal-personalizado-3.webp" alt="Enfeites de Natal com nomes, embalados com cartão da Velix 3D" fill sizes="(min-width: 768px) 480px, 100vw" className="object-cover" />
+            <Image src="/img/produtos/chaveiro-com-nome-3.webp" alt="Chaveiros com nomes, embalados com cartão da Velix 3D" fill sizes="(min-width: 768px) 480px, 100vw" className="object-cover" />
           </div>
           <div>
             <h2 id="tit-brindes" className="font-display text-2xl font-semibold text-navy md:text-3xl">

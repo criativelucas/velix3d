@@ -137,7 +137,7 @@ export default function Home() {
             Ver tudo
           </a>
         </div>
-        <ul className="scrollbar-none mx-auto mt-6 flex max-w-6xl snap-x gap-4 overflow-x-auto px-4 pb-6 pt-1">
+        <ul className="scrollbar-none mx-auto mt-6 flex max-w-6xl snap-x scroll-px-4 gap-4 overflow-x-auto px-4 pb-6 pt-1">
           {novidades.map((p) => (
             <li key={p.slug} className="w-[62%] shrink-0 snap-start sm:w-[38%] lg:w-[23.5%]">
               <ProdutoCard p={p} href={`#p-${p.slug}`} sizes="(min-width: 1024px) 270px, 62vw" />

@@ -33,11 +33,14 @@ export type ConfigLoja = {
 
 const FOTO_VAZIA = "/logo-velix.jpg";
 
-export const CATEGORIAS: Categoria[] = (dados.categorias as Categoria[]).toSorted((a, b) => a.ordem - b.ordem);
 export const PRODUTOS: Produto[] = (dados.produtos as Produto[])
   .map((p) => ({ ...p, preco: p.preco === null ? null : Number(p.preco), fotos: p.fotos.length ? p.fotos : [FOTO_VAZIA] }))
   // peças sob encomenda (sem preço) sempre no fim das listas
   .toSorted((a, b) => Number(a.preco === null) - Number(b.preco === null) || a.ordem - b.ordem);
+// categoria sem nenhuma peça visível não aparece no menu, nos filtros nem no rodapé
+export const CATEGORIAS: Categoria[] = (dados.categorias as Categoria[])
+  .filter((c) => PRODUTOS.some((p) => p.categorias.includes(c.id)))
+  .toSorted((a, b) => a.ordem - b.ordem);
 export const CONFIG_LOJA = dados.config as ConfigLoja;
 
 export const fotosDe = (p: Produto) => p.fotos;

@@ -111,7 +111,7 @@ export default function Scene({ active }: { active: boolean }) {
 function CameraRig({ sim }: { sim: RefObject<Sim> }) {
   const target = useMemo(() => new THREE.Vector3(0, 1.25, 0), []);
   useFrame(({ camera, size }, dt) => {
-    const dist = THREE.MathUtils.clamp(9.2 / (size.width / size.height), 7, 12);
+    const dist = THREE.MathUtils.clamp(10.2 / (size.width / size.height), 7.5, 13);
     const p = sim.current.pointer;
     const k = 1 - Math.exp(-dt * 3);
     camera.position.x += (p.x * 0.4 - camera.position.x) * k;

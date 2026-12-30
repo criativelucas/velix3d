@@ -2,18 +2,13 @@
 
 import Image from "next/image";
 import Link from "next/link";
+import { CATEGORIAS } from "@/data/catalogo";
 import { CONFIG } from "@/data/config";
 import { usePedido } from "./Pedido";
 import Redes from "./Redes";
 
-const MENU = [
-  { label: "Natal", href: "/#natal" },
-  { label: "Religiosos", href: "/#religiosos" },
-  { label: "Amigos de monitor", href: "/#monitor" },
-  { label: "Chaveiros", href: "/#chaveiros" },
-  { label: "Casa e escritório", href: "/#casa" },
-  { label: "Sob medida", href: "/sob-medida/" },
-];
+// segue as categorias do painel: ocultar ou criar uma lá muda o menu
+const MENU = [...CATEGORIAS.map((c) => ({ label: c.nome, href: `/#${c.id}` })), { label: "Sob medida", href: "/sob-medida/" }];
 
 export default function Header() {
   const { qtd, abrir } = usePedido();
@@ -24,13 +19,6 @@ export default function Header() {
           <Image src="/logo-velix.jpg" alt="" width={40} height={40} className="rounded-full" priority />
           <span className="font-display text-[17px] font-semibold">Velix 3D</span>
         </Link>
-        <nav aria-label="Menu principal" className="hidden gap-6 text-sm font-medium lg:flex">
-          {MENU.map((m) => (
-            <a key={m.href} href={m.href} className="text-pla/75 transition hover:text-white">
-              {m.label}
-            </a>
-          ))}
-        </nav>
         <div className="flex items-center gap-1.5">
           {/* no celular só o Instagram cabe ao lado do botão do pedido */}
           <Redes className="text-pla/75" item="rounded-full p-2 hover:text-white [&:not(:first-child)]:hidden sm:[&:not(:first-child)]:block" />
@@ -42,12 +30,14 @@ export default function Header() {
           </button>
         </div>
       </div>
-      <nav aria-label="Categorias" className="scrollbar-none flex gap-5 overflow-x-auto border-t border-white/10 px-4 py-2 text-[13px] font-medium lg:hidden">
-        {MENU.map((m) => (
-          <a key={m.href} href={m.href} className="shrink-0 text-pla/75">
-            {m.label}
-          </a>
-        ))}
+      <nav aria-label="Menu principal" className="scrollbar-none overflow-x-auto border-t border-white/10">
+        <div className="mx-auto flex w-max gap-5 px-4 py-2 text-[13px] font-medium md:gap-7 md:text-sm">
+          {MENU.map((m) => (
+            <a key={m.href} href={m.href} className="text-pla/75 transition hover:text-white">
+              {m.label}
+            </a>
+          ))}
+        </div>
       </nav>
       <div className="overflow-hidden bg-laranja py-2 text-[13px] font-bold text-navy" aria-hidden="true">
         <div className="marquee flex w-max gap-8 whitespace-nowrap">

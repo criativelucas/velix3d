@@ -75,7 +75,7 @@ export default function Catalogo() {
   const produto = aberto ? produtoPorSlug(aberto) : undefined;
 
   return (
-    <section id="catalogo" ref={secao} className="mx-auto max-w-6xl scroll-mt-28 px-4 py-16 md:py-20">
+    <section id="catalogo" ref={secao} className="mx-auto max-w-6xl scroll-mt-32 px-4 py-16 md:py-20">
       <div className="flex flex-wrap items-end justify-between gap-4">
         <div>
           <h2 className="font-display text-3xl font-semibold text-navy md:text-4xl">Todas as peças</h2>
